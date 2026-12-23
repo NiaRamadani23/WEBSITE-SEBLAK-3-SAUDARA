@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(db_seblak\.sql|migrasi_peran\.sql)$">
+    Require all denied
+</FilesMatch>

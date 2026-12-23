@@ -1,0 +1,24 @@
+
+# Konfigurasi database dan Google
+/config/database.php
+/config/google.php
+/Pelanggan/config/database.php
+/Pelanggan/config/google.php
+
+# Database dan data lokal
+/db_seblak.sql
+
+# File upload pelanggan
+/uploads/*
+!/uploads/.htaccess
+/Pelanggan/uploads/*
+!/Pelanggan/uploads/.htaccess
+
+# File rahasia
+.env
+.env.*
+
+# File sementara
+*.log
+
+/config/hash.php
